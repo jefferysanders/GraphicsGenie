@@ -1,0 +1,8 @@
+## Interface: 20504
+## Title: GraphicsGenie
+## Notes: Advanced Graphics Settings & Dynamic LOD/Bloom Schedules.
+## Author: Gemini Partner
+## Version: 1.0
+## SavedVariables: GraphicsGenieDB, DynamicLOD_DB
+
+GraphicsGenie.lua
